@@ -68,12 +68,11 @@ I enjoy building backend systems that solve real-world problems—whether it's e
 ![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
 
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Chaithumoorpa&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Chaithumoorpa&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Chaithumoorpa&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## 📊 GitHub Stats
 
----
-[![](https://visitcount.itsvg.in/api?id=Chaithumoorpa&icon=0&color=0)](https://visitcount.itsvg.in)
+![](https://github-readme-stats.vercel.app/api?username=Chaithumoorpa&show_icons=true&theme=github_dark)
 
+![](https://streak-stats.demolab.com?user=Chaithumoorpa&theme=github-dark)
+
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Chaithumoorpa&layout=compact&theme=github_dark)
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
